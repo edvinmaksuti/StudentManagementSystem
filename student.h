@@ -1,0 +1,19 @@
+#ifndef STUDENT_H
+#define STUDENT_H
+
+#include <string>
+using namespace std;
+
+struct Student {
+    int id;
+    string name;
+    string surname;
+    double grade;
+};
+
+void addStudent();
+void displayStudents();
+void searchStudent();
+void deleteStudent();
+
+#endif
