@@ -1,4 +1,3 @@
-
 #define STUDENT_H
 #define STUDENT_H
 
@@ -17,3 +16,4 @@ void displayStudents();
 void searchStudent();
 void deleteStudent();
 
+#endif
