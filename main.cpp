@@ -9,13 +9,13 @@ int main() {
 
     do {
         cout << "\n=== STUDENT MANAGEMENT SYSTEM ===\n";
-        cout << "1. Add Student\n";
-        cout << "2. Display Students\n";
-        cout << "3. Search Student\n";
-        cout << "4. Delete Student\n";
-        cout << "5. Exit\n";
+        cout << "1. Shto Student\n";
+        cout << "2.  Shfaq Studentet\n";
+        cout << "3. Kerko Studentet\n";
+        cout << "4. Fshij Studentet\n";
+        cout << "5. Dil nga programi\n";
 
-        cout << "Choose an option: ";
+        cout << "Zgjedh nje opsion: ";
         cin >> choice;
 
      switch (choice) {
@@ -32,10 +32,10 @@ int main() {
              deleteStudent();
              break;
          case 5:
-             cout << "Goodbye!\n";
+             cout << "Kaloni Mire!\n";
              break;
           default:
-             cout << "Invalid option!\n";
+             cout << "Zgjidhje e pa lejuar!\n";
         }
 
     } while (choice != 5);
