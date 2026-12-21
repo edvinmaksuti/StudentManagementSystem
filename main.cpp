@@ -18,24 +18,24 @@ int main() {
         cout << "Choose an option: ";
         cin >> choice;
 
-        switch (choice) {
-            case 1:
-                addStudent();
+     switch (choice) {
+         case 1:
+             addStudent();
                 break;
             case 2:
-                displayStudents();
+            displayStudents();
                 break;
-            case 3:
-                searchStudent();
+      case 3:
+             searchStudent();
                 break;
-            case 4:
-                deleteStudent();
-                break;
-            case 5:
-                cout << "Goodbye!\n";
-                break;
-            default:
-                cout << "Invalid option!\n";
+     case 4:
+             deleteStudent();
+             break;
+         case 5:
+             cout << "Goodbye!\n";
+             break;
+          default:
+             cout << "Invalid option!\n";
         }
 
     } while (choice != 5);
