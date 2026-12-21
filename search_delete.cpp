@@ -15,10 +15,10 @@ void searchStudent() {
 
     for (int i = 0; i < studentCount; i++) {
         if (students[i].id == id) {
-            cout << "Student found!\n";
-            cout << "Name: " << students[i].name << "\n";
-            cout << "Surname: " << students[i].surname << "\n";
-            cout << "Grade: " << students[i].grade << "\n";
+            cout << "Studenti nuk u gjete\n";
+            cout << "Emri: " << students[i].name << "\n";
+            cout << "Mbiemri: " << students[i].surname << "\n";
+            cout << "Nota: " << students[i].grade << "\n";
             return;
         }
     }
@@ -39,10 +39,10 @@ void deleteStudent() {
             }
 
             studentCount--;
-            cout << "Studenti u fshi me sukses!\n";
-            return;
+            cout  << "Studenti u fshi me sukses!\n";
+             return;
+            }
         }
-    }
 
-    cout << "Studenti nuk eshte gjetur!\n";
+            cout << "Studenti nuk eshte gjetur!\n";
 }
