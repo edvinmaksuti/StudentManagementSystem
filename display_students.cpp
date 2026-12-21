@@ -9,15 +9,15 @@ extern int studentCount;
 
 void displayStudents() {
     if (studentCount == 0) {
-        cout << "No students registered!\n";
+        cout << "Ska student te regjistruar!\n";
         return;
     }
 
     for (int i = 0; i < studentCount; i++) {
-        cout << "\nStudent ID: " << students[i].id;
-        cout << "\nName: " << students[i].name;
-        cout << "\nSurname: " << students[i].surname;
-        cout << "\nGrade: " << students[i].grade;
+        cout << "\nId e studentit: " << students[i].id;
+        cout << "\nEmri: " << students[i].name;
+        cout << "\nMbiemri: " << students[i].surname;
+        cout << "\nNota: " << students[i].grade;
         cout << "\n----------------------\n";
     }
 }
